@@ -190,7 +190,7 @@ $faqs = [
         </ul>
 
         <div class="nav-cta">
-            <a class="btn-ghost" href="{{ route('language.switch', $isArabic ? 'en' : 'ar') }}">
+            <a class="btn-ghost" href="{{ \Mcamara\LaravelLocalization\Facades\LaravelLocalization::getLocalizedURL($isArabic ? 'en' : 'ar', null, [], true) }}">
                 {{ $isArabic ? 'English' : 'العربية' }}
             </a>
             <a href="#pricing" class="btn-primary">{{ $t('Start Free Trial', 'ابدأ التجربة المجانية') }}</a>
@@ -205,7 +205,7 @@ $faqs = [
                     <a href="#pricing">{{ $t('Pricing', 'الأسعار') }}</a>
                     <a href="#testimonials">{{ $t('Reviews', 'آراء العملاء') }}</a>
                     <a href="#faq">{{ $t('FAQ', 'الأسئلة الشائعة') }}</a>
-                    <a href="{{ route('language.switch', $isArabic ? 'en' : 'ar') }}">{{ $isArabic ? 'English' : 'العربية' }}</a>
+                    <a href="{{\Mcamara\LaravelLocalization\Facades\LaravelLocalization::getLocalizedURL($isArabic ? 'en' : 'ar', null, [], true) }}">{{ $isArabic ? 'English' : 'العربية' }}</a>
                 </div>
             </details>
         </div>
