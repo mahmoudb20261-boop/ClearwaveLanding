@@ -1072,4 +1072,16 @@ Free for personal and commercial use
       .stats-grid { grid-template-columns: 1fr 1fr; }
       .hero-trust { gap: 12px; }
       .trust-divider { display: none; }
+      html[dir="rtl"] .toggle-switch.annual::after {
+  transform: translateX(0);
+}
+
+
     }
+html[dir="rtl"] .toggle-switch.annual::after {
+  transform: translateX(0);
+}
+
+html[dir="rtl"] .toggle-switch:not(.annual)::after {
+  transform: translateX(24px);
+}
